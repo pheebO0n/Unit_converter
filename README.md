@@ -32,5 +32,5 @@ A simple web-based unit converter built with Python and Flask, implementing the 
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/pheebO0n/Unitconverter.git
+git clone https://github.com/pheebO0n/Unit_converter.git
 cd unit-converter
